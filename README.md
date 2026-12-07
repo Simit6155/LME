@@ -118,8 +118,4 @@ cik <number>;
 
 There are no variables, functions, loops or arithmetic operations yet.
 
-I mainly made this project because I wanted to understand how a compiler takes source code and turns it into an actual executable.
 
-## License
-
-[MIT](LICENSE)
