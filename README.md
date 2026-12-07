@@ -3,8 +3,6 @@
 ![GitHub stars](https://img.shields.io/github/stars/Simit6155/LME?style=for-the-badge&logo=github)
 ![GitHub forks](https://img.shields.io/github/forks/Simit6155/LME?style=for-the-badge&logo=github)
 ![GitHub issues](https://img.shields.io/github/issues/Simit6155/LME?style=for-the-badge&logo=github)
-![Last commit](https://img.shields.io/github/last-commit/Simit6155/LME?style=for-the-badge&logo=github)
-![License](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)
 
 ## About
 
